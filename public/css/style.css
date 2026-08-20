@@ -742,41 +742,12 @@ a {
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        gap: 1.15rem;
-        margin-bottom: 0.75rem;
         width: 100%;
         z-index: 20;
     }
 
     .hero__info {
-        position: relative;
-        left: 0;
-        bottom: 0;
-        transform: none;
-        display: flex;
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-        gap: clamp(0.75rem, 3vw, 1.5rem);
-        text-align: left;
-        width: 100%;
-        max-width: min(90vw, 360px);
-    }
-
-    .hero__info-text {
-        font-size: clamp(0.68rem, 2.7vw, 0.8rem);
-        line-height: 1.35;
-        letter-spacing: -0.01em;
-        opacity: 0.85;
-    }
-    
-    .hero__info-ampersand {
-        display: inline-block;
-        font-size: 1.35rem;
-        font-family: serif;
-        font-weight: 300;
-        opacity: 0.5;
-        line-height: 1;
+        display: none !important;
     }
     
     .hero__cta {
