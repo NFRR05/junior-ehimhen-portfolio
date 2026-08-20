@@ -671,7 +671,7 @@ a {
         left: 50%;
         transform: translate(-50%, -50%);
         width: 100%;
-        max-width: 360px;
+        max-width: 440px;
         height: 0;
         pointer-events: none;
         z-index: 10;
@@ -683,10 +683,10 @@ a {
         align-items: center;
         justify-content: center;
         text-align: center;
-        font-size: clamp(2.85rem, 10.5vw, 4.3rem);
-        line-height: 0.91;
+        font-size: clamp(3.2rem, 12vw, 4.8rem);
+        line-height: 0.88;
         letter-spacing: -0.04em;
-        gap: clamp(4.2rem, 11.5vh, 6.2rem);
+        gap: clamp(5rem, 13.5vh, 7.2rem);
         width: 100%;
         max-width: 100%;
         position: relative;
@@ -711,30 +711,30 @@ a {
     }
 
     .floating-img {
-        max-height: 72px;
+        max-height: 88px;
     }
 
     .floating-img--1 {
-        width: 78px;
-        left: calc(50% - 116px);
+        width: 94px;
+        left: calc(50% - 140px);
         top: 50%;
     }
 
     .floating-img--3 {
-        width: 42px;
-        left: calc(50% - 44px);
+        width: 50px;
+        left: calc(50% - 52px);
         top: 50%;
     }
 
     .floating-img--4 {
-        width: 66px;
-        left: calc(50% + 6px);
+        width: 78px;
+        left: calc(50% + 8px);
         top: 50%;
     }
 
     .floating-img--2 {
-        width: 82px;
-        left: calc(50% + 64px);
+        width: 98px;
+        left: calc(50% + 78px);
         top: 50%;
     }
     
