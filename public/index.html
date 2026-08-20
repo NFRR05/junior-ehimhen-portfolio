@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Junior Ehimhen — Product & Industrial Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=2.1">
+</head>
+<body>
+
+    <!-- OVERLAY FULLSCREEN GLASS MENU -->
+    <nav class="menu-overlay" id="menuOverlay" aria-hidden="true">
+        <div class="menu-overlay__container">
+            <ul class="menu-overlay__list">
+                <li class="menu-overlay__item">
+                    <a href="#home" class="menu-overlay__link">Home</a>
+                </li>
+                <li class="menu-overlay__item">
+                    <a href="#projects" class="menu-overlay__link">Progetti</a>
+                </li>
+                <li class="menu-overlay__item">
+                    <a href="#about" class="menu-overlay__link">Chi Sono &amp; Metodo</a>
+                </li>
+                <li class="menu-overlay__item">
+                    <a href="#contact" class="menu-overlay__link">Contatti</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="hero" id="home">
+        
+        <!-- TOP: Menu Trigger -->
+        <header class="hero__header">
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <!-- CENTER: Typography & Floating Images -->
+        <section class="hero__center">
+            <h1 class="hero__title">
+                <span class="hero__title-bold">
+                    PLASMO<br>
+                    ESPERIENZE TATTILI
+                </span>
+                <span class="hero__title-light">
+                    ATTRAVERSO PROCESSI RIGOROSI
+                </span>
+            </h1>
+
+            <!-- FLOATING IMAGES (Draggable Stickers) -->
+            <div class="hero__images">
+                <img src="assets/images/sketch-1.png" alt="Sketch 1" class="floating-img floating-img--1" draggable="false">
+                <img src="assets/images/sketch-3.png" alt="Sketch 3" class="floating-img floating-img--3" draggable="false">
+                <img src="assets/images/sketch-4.png" alt="Sketch 4" class="floating-img floating-img--4" draggable="false">
+                <img src="assets/images/sketch-2.png" alt="Sketch 2" class="floating-img floating-img--2" draggable="false">
+            </div>
+        </section>
+
+        <!-- BOTTOM: Info & CTA -->
+        <footer class="hero__footer">
+            
+            <div class="hero__info">
+                <p class="hero__info-text">
+                    QUESTO PORTFOLIO<br>
+                    RACCOGLIE I PROGETTI<br>
+                    CHE HO REALIZZATO
+                </p>
+                <span class="hero__info-ampersand">&amp;</span>
+                <p class="hero__info-text">
+                    I LORO PROCESSI NEL<br>
+                    CORSO DEGLI ULTIMI ANNI.
+                </p>
+            </div>
+
+            <a href="#contact" class="hero__cta" id="heroCta">
+                <span class="hero__cta-text">Teniamoci in contatto</span>
+                <span class="hero__cta-icon-wrapper">
+                    <img src="assets/arrow-pure.svg" alt="Freccia" class="hero__cta-icon">
+                </span>
+            </a>
+
+        </footer>
+
+    </main>
+
+    <!-- SELECTED PROJECTS SECTION -->
+    <section class="projects-section" id="projects">
+        <!-- STICKY BACKGROUND MARQUEE -->
+        <div class="projects-marquee-sticky">
+            <div class="projects-marquee" aria-label="Progetti Selezionati">
+                <div class="projects-marquee__track">
+                    <span class="projects-marquee__item">Progetti Selezionati</span>
+                    <span class="projects-marquee__separator">—</span>
+                    <span class="projects-marquee__item">Progetti Selezionati</span>
+                    <span class="projects-marquee__separator">—</span>
+                    <span class="projects-marquee__item">Progetti Selezionati</span>
+                    <span class="projects-marquee__separator">—</span>
+                    <span class="projects-marquee__item">Progetti Selezionati</span>
+                    <span class="projects-marquee__separator">—</span>
+                </div>
+                <div class="projects-marquee__track" aria-hidden="true">
+                    <span class="projects-marquee__item">Progetti Selezionati</span>
+                    <span class="projects-marquee__separator">—</span>
+                    <span class="projects-marquee__item">Progetti Selezionati</span>
+                    <span class="projects-marquee__separator">—</span>
+                    <span class="projects-marquee__item">Progetti Selezionati</span>
+                    <span class="projects-marquee__separator">—</span>
+                    <span class="projects-marquee__item">Progetti Selezionati</span>
+                    <span class="projects-marquee__separator">—</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ASYMMETRICAL 2-COLUMN PROJECT GRID -->
+        <div class="projects-container">
+            <div class="projects-grid">
+                
+                <!-- LEFT COLUMN: 01, 03, 06 -->
+                <div class="projects-grid__col projects-grid__col--left" data-parallax-speed="0.04">
+                    
+                    <!-- 01 Atelier -->
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-card__image-wrapper">
+                            <img src="assets/projects/01_atelier_tavola.jpg" alt="01 — ATELIER Tavola di Progetto" class="project-card__image" loading="lazy">
+                        </div>
+                        <div class="project-card__info">
+                            <h2 class="project-card__title">01 — ATELIER</h2>
+                            <div class="project-card__meta">
+                                <span class="project-card__tag">SPAZIO ESPOSITIVO</span>
+                                <span class="project-card__tag">ARCHITETTURA</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 03 Ostello Zen Room -->
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-card__image-wrapper">
+                            <img src="assets/projects/03_ostello-zen-room_tavola.jpg" alt="03 — OSTELLO ZEN ROOM Tavola di Progetto" class="project-card__image" loading="lazy">
+                        </div>
+                        <div class="project-card__info">
+                            <h2 class="project-card__title">03 — OSTELLO, ZEN ROOM</h2>
+                            <div class="project-card__meta">
+                                <span class="project-card__tag">INTERIOR DESIGN</span>
+                                <span class="project-card__tag">HOSPITALITY</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 06 Palestra -->
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-card__image-wrapper">
+                            <img src="assets/projects/06_palestra_tavola.jpg" alt="06 — PALESTRA Tavola di Progetto" class="project-card__image" loading="lazy">
+                        </div>
+                        <div class="project-card__info">
+                            <h2 class="project-card__title">06 — PALESTRA</h2>
+                            <div class="project-card__meta">
+                                <span class="project-card__tag">CENTRO SPORTIVO</span>
+                                <span class="project-card__tag">LEGNO &amp; VETRO</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- RIGHT COLUMN: 02, 04, 07 -->
+                <div class="projects-grid__col projects-grid__col--right" data-parallax-speed="-0.04">
+
+                    <!-- 02 Green Core Office -->
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-card__image-wrapper">
+                            <img src="assets/projects/02_green-core-office_tavola.jpg" alt="02 — GREEN CORE OFFICE Tavola di Progetto" class="project-card__image" loading="lazy">
+                        </div>
+                        <div class="project-card__info">
+                            <h2 class="project-card__title">02 — GREEN CORE OFFICE</h2>
+                            <div class="project-card__meta">
+                                <span class="project-card__tag">WORKSPACE</span>
+                                <span class="project-card__tag">ARCHITETTURA</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 04 Villette a Schiera -->
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-card__image-wrapper">
+                            <img src="assets/projects/04_villette-a-schiera_tavola.jpg" alt="04 — VILLETTE A SCHIERA Tavola di Progetto" class="project-card__image" loading="lazy">
+                        </div>
+                        <div class="project-card__info">
+                            <h2 class="project-card__title">04 — VILLETTE A SCHIERA</h2>
+                            <div class="project-card__meta">
+                                <span class="project-card__tag">RESIDENZIALE</span>
+                                <span class="project-card__tag">STUDIO LUCE</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 07 Processo Product Design -->
+                    <article class="project-card reveal-on-scroll">
+                        <div class="project-card__image-wrapper">
+                            <img src="assets/projects/07_processo-product-design.jpg" alt="07 — PROCESSO & PRODUCT DESIGN" class="project-card__image" loading="lazy">
+                        </div>
+                        <div class="project-card__info">
+                            <h2 class="project-card__title">07 — PROCESSO &amp; PRODUCT DESIGN</h2>
+                            <div class="project-card__meta">
+                                <span class="project-card__tag">PRODUCT DESIGN</span>
+                                <span class="project-card__tag">STUDIO FORME</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS / FILOSOFIA SECTION -->
+    <section id="process" class="process-section">
+        <div class="container process-container">
+            <div class="process-header reveal-on-scroll">
+                <h2 class="process-title">APPROCCIO ALLA PROGETTAZIONE</h2>
+                <p class="process-subtitle">Quattro principi fondamentali che guidano ogni ricerca formale, dallo schizzo concettuale alla tavola esecutiva.</p>
+            </div>
+
+            <div class="process-accordion reveal-on-scroll">
+                <!-- 01 Materia (Open by default) -->
+                <div class="process-accordion__item is-active">
+                    <img src="assets/projects/process_materia.jpg" alt="Materia" class="process-accordion__bg">
+                    <div class="process-accordion__overlay"></div>
+                    <div class="process-accordion__content">
+                        <h3 class="process-accordion__title">Materia</h3>
+                        <p class="process-accordion__desc">Legno, pietra, carta di riso: materiali naturali e tradizionali, lasciati riconoscibili nella loro texture.</p>
+                    </div>
+                </div>
+                <!-- 02 -->
+                <div class="process-accordion__item">
+                    <img src="assets/projects/process_silenzio.jpg" alt="Silenzio" class="process-accordion__bg">
+                    <div class="process-accordion__overlay"></div>
+                    <div class="process-accordion__content">
+                        <h3 class="process-accordion__title">Silenzio</h3>
+                        <p class="process-accordion__desc">Atmosfere calme e meditative, ispirate alla tradizione architettonica giapponese.</p>
+                    </div>
+                </div>
+                <!-- 03 -->
+                <div class="process-accordion__item">
+                    <img src="assets/projects/process_essenza.jpg" alt="Essenza" class="process-accordion__bg">
+                    <div class="process-accordion__overlay"></div>
+                    <div class="process-accordion__content">
+                        <h3 class="process-accordion__title">Essenza</h3>
+                        <p class="process-accordion__desc">"Less is more", il principio di Mies van der Rohe applicato a ogni scelta progettuale.</p>
+                    </div>
+                </div>
+                <!-- 04 -->
+                <div class="process-accordion__item">
+                    <img src="assets/projects/process_contesto.jpg" alt="Contesto" class="process-accordion__bg">
+                    <div class="process-accordion__overlay"></div>
+                    <div class="process-accordion__content">
+                        <h3 class="process-accordion__title">Contesto</h3>
+                        <p class="process-accordion__desc">Legame diretto tra l'edificio e l'ambiente che lo circonda, mai imposto sopra di esso.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ARCHITECTURAL FOOTER WITH BRAND, EMAIL FORM & BOTTOM CAROUSEL -->
+    <footer class="site-footer" id="contact">
+        
+        <!-- TOP: Main Footer Content -->
+        <div class="footer-main">
+            <div class="footer-container">
+                
+                <!-- Left Column: Brand, Tagline, Contact Form, Copyright -->
+                <div class="footer-brand-col reveal-on-scroll">
+                    <h2 class="footer-brand__name">Diamo forma alla tua prossima visione.</h2>
+                    <p class="footer-brand__tagline">
+                        Dalla ricerca materica alla sintesi formale nello spazio. Lascia la tua email per avviare un dialogo progettuale, discutere una collaborazione o richiedere la documentazione completa.
+                    </p>
+
+                    <!-- Contact Form (Email Input Only with High Clarity) -->
+                    <form class="footer-contact-form" id="footerContactForm" novalidate>
+                        <label for="footerEmailInput" class="footer-form-label">
+                            Ricevi una risposta entro 24 ore:
+                        </label>
+                        <div class="footer-input-wrapper">
+                            <input 
+                                type="email" 
+                                class="footer-input" 
+                                id="footerEmailInput" 
+                                placeholder="Inserisci qui il tuo indirizzo email..." 
+                                required 
+                                autocomplete="email"
+                                aria-label="Indirizzo Email per contatto"
+                            >
+                            <button type="submit" class="footer-submit-btn" aria-label="Invia email">
+                                <span class="footer-submit-btn__text">Invia</span>
+                                <span class="footer-submit-btn__icon-wrapper">
+                                    <img src="assets/arrow-pure.svg" alt="Freccia" class="footer-submit-btn__icon">
+                                </span>
+                            </button>
+                        </div>
+                        <div class="footer-form-status" id="footerFormStatus" aria-live="polite"></div>
+                    </form>
+
+                    <div class="footer-copyright">
+                        <p>© 2026 Junior Ehimhen — <span>Architecture &amp; Product Design · Milano</span></p>
+                    </div>
+                </div>
+
+                <!-- Right Columns: Quick links, Socials, Documents -->
+                <div class="footer-links-group reveal-on-scroll">
+                    
+                    <!-- Quick Links -->
+                    <div class="footer-links-col">
+                        <h3 class="footer-links-col__title">NAVIGAZIONE</h3>
+                        <ul class="footer-links-col__list">
+                            <li><a href="#home" class="footer-link">Home</a></li>
+                            <li><a href="#projects" class="footer-link">Progetti</a></li>
+                            <li><a href="#process" class="footer-link">Metodo &amp; Pilastri</a></li>
+                            <li><a href="#home" class="footer-link">Chi Sono</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Socials -->
+                    <div class="footer-links-col">
+                        <h3 class="footer-links-col__title">CONNESSIONI</h3>
+                        <ul class="footer-links-col__list">
+                            <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer-link">Instagram</a></li>
+                            <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a></li>
+                            <li><a href="mailto:juniorehimhen@gmail.com" class="footer-link">Email Diretta</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Documents & Legal -->
+                    <div class="footer-links-col">
+                        <h3 class="footer-links-col__title">DOCUMENTI</h3>
+                        <ul class="footer-links-col__list">
+                            <li><a href="assets/projects/00_copertina.jpg" target="_blank" class="footer-link">Portfolio (PDF)</a></li>
+                            <li><a href="assets/projects/00_chi-sono.jpg" target="_blank" class="footer-link">Curriculum Vitae</a></li>
+                            <li><a href="#contact" class="footer-link">Note di Ricerca</a></li>
+                            <li><a href="#contact" class="footer-link">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- BOTTOM: Draggable Project Image Carousel -->
+        <div class="footer-carousel-wrapper" id="footerCarouselWrapper">
+            <div class="footer-carousel" id="footerCarousel" aria-label="Carosello progetti trascinabile">
+                
+                <!-- Track 1 -->
+                <div class="footer-carousel-track" id="footerCarouselTrack">
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/01_atelier_tavola.jpg" alt="01 Atelier Tavola" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/03_ostello-zen-room_tavola.jpg" alt="03 Zen Room Tavola" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/05_riferimento-mies-van-der-rohe.jpg" alt="Mies van der Rohe Riferimento" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/02_green-core-office_tavola.jpg" alt="02 Green Core Office" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/06_palestra_tavola.jpg" alt="06 Palestra Tavola" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/07_processo-product-design.jpg" alt="07 Processo Product Design" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/04_villette-a-schiera_tavola.jpg" alt="04 Villette a Schiera" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                </div>
+
+                <!-- Track 2 -->
+                <div class="footer-carousel-track" aria-hidden="true">
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/01_atelier_tavola.jpg" alt="01 Atelier Tavola" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/03_ostello-zen-room_tavola.jpg" alt="03 Zen Room Tavola" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/05_riferimento-mies-van-der-rohe.jpg" alt="Mies van der Rohe Riferimento" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/02_green-core-office_tavola.jpg" alt="02 Green Core Office" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/06_palestra_tavola.jpg" alt="06 Palestra Tavola" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/07_processo-product-design.jpg" alt="07 Processo Product Design" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/04_villette-a-schiera_tavola.jpg" alt="04 Villette a Schiera" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                </div>
+
+                <!-- Track 3 (Extra buffer for seamless infinite drag) -->
+                <div class="footer-carousel-track" aria-hidden="true">
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/01_atelier_tavola.jpg" alt="01 Atelier Tavola" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/03_ostello-zen-room_tavola.jpg" alt="03 Zen Room Tavola" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/05_riferimento-mies-van-der-rohe.jpg" alt="Mies van der Rohe Riferimento" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/02_green-core-office_tavola.jpg" alt="02 Green Core Office" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/06_palestra_tavola.jpg" alt="06 Palestra Tavola" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/07_processo-product-design.jpg" alt="07 Processo Product Design" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                    <div class="footer-carousel-item">
+                        <img src="assets/projects/04_villette-a-schiera_tavola.jpg" alt="04 Villette a Schiera" class="footer-carousel-img" loading="lazy" draggable="false">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="js/main.js?v=2.1"></script>
+</body>
+</html>

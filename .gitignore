@@ -1,0 +1,13 @@
+# Documentazione, appunti e brief
+BRAND_IDENTITY.md
+STRUCTURE.md
+info-client/
+moodboard-imgs/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+.vercel/

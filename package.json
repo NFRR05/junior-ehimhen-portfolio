@@ -1,0 +1,8 @@
+{
+  "name": "junior-ehimhen-portfolio",
+  "version": "1.0.0",
+  "description": "Junior Ehimhen - Architecture & Product Design Portfolio",
+  "scripts": {
+    "dev": "python -m http.server 8080 -d public"
+  }
+}
