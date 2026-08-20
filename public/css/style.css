@@ -465,7 +465,7 @@ a {
 
 .floating-img--1 {
     width: clamp(185px, 20vw, 325px);
-    top: 58%;
+    top: 50%;
     left: calc(50% - min(460px, 33vw));
     transform: translateY(-50%) rotate(-8deg);
     animation: sticker-pop-1 0.75s cubic-bezier(0.34, 1.56, 0.64, 1) 0.55s both;
@@ -473,7 +473,7 @@ a {
 
 .floating-img--3 {
     width: clamp(85px, 9.5vw, 150px);
-    top: 59%;
+    top: 50%;
     left: calc(50% - min(160px, 11vw));
     transform: translateY(-50%) rotate(4deg);
     animation: sticker-pop-3 0.75s cubic-bezier(0.34, 1.56, 0.64, 1) 0.75s both;
@@ -481,7 +481,7 @@ a {
 
 .floating-img--4 {
     width: clamp(145px, 15.5vw, 245px);
-    top: 58%;
+    top: 50%;
     left: calc(50% + min(18px, 1.5vw));
     transform: translateY(-50%) rotate(-6deg);
     animation: sticker-pop-4 0.75s cubic-bezier(0.34, 1.56, 0.64, 1) 0.95s both;
@@ -489,7 +489,7 @@ a {
 
 .floating-img--2 {
     width: clamp(190px, 21vw, 335px);
-    top: 57%;
+    top: 50%;
     left: calc(50% + min(230px, 16.5vw));
     transform: translateY(-50%) rotate(7deg);
     animation: sticker-pop-2 0.75s cubic-bezier(0.34, 1.56, 0.64, 1) 1.15s both;
@@ -718,24 +718,28 @@ a {
         width: 94px;
         left: calc(50% - 140px);
         top: 50%;
+        transform: translateY(-50%) rotate(-8deg);
     }
 
     .floating-img--3 {
         width: 50px;
         left: calc(50% - 52px);
         top: 50%;
+        transform: translateY(-50%) rotate(4deg);
     }
 
     .floating-img--4 {
         width: 78px;
         left: calc(50% + 8px);
         top: 50%;
+        transform: translateY(-50%) rotate(-6deg);
     }
 
     .floating-img--2 {
         width: 98px;
         left: calc(50% + 78px);
         top: 50%;
+        transform: translateY(-50%) rotate(7deg);
     }
     
     .hero__footer {
