@@ -401,6 +401,50 @@ document.addEventListener('DOMContentLoaded', () => {
             requestAnimationFrame(animateCarousel);
         }
     }
+
+    /* ========================================================
+       DARK / LIGHT THEME TOGGLE HANDLER (DESKTOP & MOBILE)
+       ======================================================== */
+    const themeBtnDesktop = document.getElementById('themeToggleDesktop');
+    const themeBtnMobile = document.getElementById('themeToggleMobile');
+    const themeMobileText = themeBtnMobile ? themeBtnMobile.querySelector('.theme-toggle-text') : null;
+
+    function updateThemeUI(isDark) {
+        if (themeMobileText) {
+            themeMobileText.textContent = isDark ? 'Modalità Chiara' : 'Modalità Scura';
+        }
+        if (themeBtnDesktop) {
+            themeBtnDesktop.setAttribute('title', isDark ? 'Passa al tema chiaro' : 'Passa al tema scuro');
+            themeBtnDesktop.setAttribute('aria-label', isDark ? 'Passa al tema chiaro' : 'Passa al tema scuro');
+        }
+    }
+
+    function toggleTheme() {
+        const isCurrentDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        const newTheme = isCurrentDark ? 'light' : 'dark';
+        
+        if (newTheme === 'dark') {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+            document.documentElement.removeAttribute('data-theme');
+        }
+
+        try {
+            localStorage.setItem('theme', newTheme);
+        } catch (e) {}
+
+        updateThemeUI(newTheme === 'dark');
+    }
+
+    if (themeBtnDesktop) {
+        themeBtnDesktop.addEventListener('click', toggleTheme);
+    }
+    if (themeBtnMobile) {
+        themeBtnMobile.addEventListener('click', toggleTheme);
+    }
+
+    // Sync initial state
+    updateThemeUI(document.documentElement.getAttribute('data-theme') === 'dark');
 });
 
 
