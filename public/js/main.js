@@ -29,7 +29,16 @@ document.addEventListener('DOMContentLoaded', () => {
                     const targetEl = document.querySelector(targetId);
                     if (targetEl) {
                         e.preventDefault();
-                        lenis.scrollTo(targetEl, { offset: 0, duration: 1.2 });
+                        lenis.scrollTo(targetEl, { 
+                            offset: 0, 
+                            duration: 1.2,
+                            onComplete: () => {
+                                if (targetId === '#contact') {
+                                    const emailInput = document.getElementById('footerEmailInput');
+                                    if (emailInput) emailInput.focus();
+                                }
+                            }
+                        });
                     }
                 }
             });
