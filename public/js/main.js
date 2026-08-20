@@ -1,4 +1,41 @@
 document.addEventListener('DOMContentLoaded', () => {
+    /* ========================================================
+       LENIS SMOOTH SCROLL INITIALIZATION
+       ======================================================== */
+    let lenis = null;
+    if (typeof Lenis !== 'undefined') {
+        lenis = new Lenis({
+            duration: 1.2,
+            easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+            orientation: 'vertical',
+            gestureOrientation: 'vertical',
+            smoothWheel: true,
+            wheelMultiplier: 0.95,
+            touchMultiplier: 1.4,
+            infinite: false,
+        });
+
+        function raf(time) {
+            lenis.raf(time);
+            requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+
+        // Smooth scroll for all internal anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', (e) => {
+                const targetId = anchor.getAttribute('href');
+                if (targetId && targetId !== '#') {
+                    const targetEl = document.querySelector(targetId);
+                    if (targetEl) {
+                        e.preventDefault();
+                        lenis.scrollTo(targetEl, { offset: 0, duration: 1.2 });
+                    }
+                }
+            });
+        });
+    }
+
     const menuBtn = document.getElementById('menuToggle');
     const menuOverlay = document.getElementById('menuOverlay');
     const menuLinks = document.querySelectorAll('.menu-overlay__link');
@@ -78,12 +115,21 @@ document.addEventListener('DOMContentLoaded', () => {
             isTicking = false;
         }
 
-        window.addEventListener('scroll', () => {
-            if (!isTicking) {
-                window.requestAnimationFrame(updateParallax);
-                isTicking = true;
-            }
-        }, { passive: true });
+        if (lenis) {
+            lenis.on('scroll', () => {
+                if (!isTicking) {
+                    window.requestAnimationFrame(updateParallax);
+                    isTicking = true;
+                }
+            });
+        } else {
+            window.addEventListener('scroll', () => {
+                if (!isTicking) {
+                    window.requestAnimationFrame(updateParallax);
+                    isTicking = true;
+                }
+            }, { passive: true });
+        }
 
         window.addEventListener('resize', () => {
             if (!isTicking) {

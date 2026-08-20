@@ -22,9 +22,29 @@
     font-style: normal;
 }
 
-/* Base Reset */
+/* Base Reset & Lenis Smooth Scroll */
 html {
-    scroll-behavior: smooth;
+    scroll-behavior: auto;
+}
+
+html.lenis, html.lenis body {
+    height: auto;
+}
+
+.lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+    overflow: hidden;
+}
+
+.lenis.lenis-smooth iframe {
+    pointer-events: none;
 }
 
 * {
